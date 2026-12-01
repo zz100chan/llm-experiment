@@ -1,0 +1,13 @@
+Factual:
+1. Macrolophus would cost damage in common situation, regardless of prey presence
+3.(1) the generalist predatory bug Macrolophus pygmaeus and the greenhouse whitefly
+Trialeurodes vaporariorum, (2) the generalist predatory bug Nesidiocoris tenuis and the tobacco whitefly Bemisia tabaci and
+(3) the specialist predatory mite Phytoseiulus persimilis and the spider mite Tetranychus urticae.
+4. cross diffusion between the three species, plant-defense of macrolophus to spider mite, Macrolophus predation on spider mite, intra-guild predation of macrolophus on phytoseiulus
+
+Cross-document
+7. To aid growers' decision-making where it can forecast the pest-predator dynamics in 1-3 weeks ahead, suggest agent release number  
+8. Supplementary food will negate the slow dispersal, fruit damage and cannibalism as more energy source is available. The supplementary food availability, locations will affect marolophus dispersal rate but frequency of supplementing food did not affect macrolophus population size.
+
+Inference:
+10. As the forecast model was built based on semi-commercial setting, a validation of the forecasting model output in real commercial settings to prove its robustness and accuracy afordecision-support

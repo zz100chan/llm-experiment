@@ -1,0 +1,5 @@
+The reranker scores relevance between the question and each retrieved chunk,
+but that doesn't necessarily mean the answer improves.
+Context precision: whether the useful chunks are ranked at the top of the selected chunks.
+Faithfulness: whether the LLM's answer is supported by the selected chunks.
+Answer relevancy: whether the answer actually addresses the question.

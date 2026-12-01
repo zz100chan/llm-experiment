@@ -1,0 +1,14 @@
+# Python 3.11
+llama-index-core==0.14.20
+llama-index-embeddings-huggingface==0.7.0
+llama-index-llms-openai==0.7.5
+llama-index-readers-file==0.6.0
+PyMuPDF==1.27.2.2
+docx2txt==0.9
+sentence-transformers==5.3.0
+ragas==0.4.3
+datasets==4.8.4
+langchain-openai==1.1.14
+langchain-huggingface==1.2.2
+python-dotenv==1.2.2
+pandas==2.3.3

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "factual_1",
+    "category": "factual",
+    "question": "In what situation will Macrolophus pygmaeus affect the crop production, in Moerkens 2016 paper? Will prey presence affect the damage?",
+    "ground_truth": "Macrolophus would cause damage in common situations, regardless of prey presence."
+  },
+  {
+    "id": "factual_3",
+    "category": "factual",
+    "question": "What insects were studied in Moerkens 2021 paper?",
+    "ground_truth": "(1) The generalist predatory bug Macrolophus pygmaeus and the greenhouse whitefly Trialeurodes vaporariorum, (2) the generalist predatory bug Nesidiocoris tenuis and the tobacco whitefly Bemisia tabaci, and (3) the specialist predatory mite Phytoseiulus persimilis and the spider mite Tetranychus urticae."
+  },
+  {
+    "id": "factual_4",
+    "category": "factual",
+    "question": "What are the main factors affecting the interaction between predatory mites and spider mites in Chan's spider mite paper?",
+    "ground_truth": "Cross-diffusion between the three species, plant-defense of Macrolophus to spider mite, Macrolophus predation on spider mite, and intra-guild predation of Macrolophus on Phytoseiulus."
+  },
+  {
+    "id": "cross_7",
+    "category": "cross_document",
+    "question": "What is the ultimate aim of Chan's biocontrol papers?",
+    "ground_truth": "To aid growers' decision-making by forecasting pest-predator dynamics 1-3 weeks ahead and suggesting biocontrol agent release numbers."
+  },
+  {
+    "id": "cross_8",
+    "category": "cross_document",
+    "question": "What does supplementary food do to Macrolophus? What factors should be considered when supplementing Macrolophus and what factors do not matter?",
+    "ground_truth": "Supplementary food negates slow dispersal, fruit damage, and cannibalism by providing more energy. Supplementary food availability and locations affect Macrolophus dispersal rate, but frequency of supplementing food did not affect Macrolophus population size."
+  },
+  {
+    "id": "inference_10",
+    "category": "inference",
+    "question": "What is lacking among these forecasting models to bring real impact to biocontrol decision support?",
+    "ground_truth": "The forecasting models were built in semi-commercial settings. Validation in real commercial settings is needed to prove robustness and accuracy for decision support."
+  }
+]

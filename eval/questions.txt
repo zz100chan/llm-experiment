@@ -1,0 +1,18 @@
+
+# High population densities of Macrolophus pygmaeus on tomato plants can cause economic fruit damage: interaction with Pepino mosaic virus?
+1. Is Macrolophus as a biocontrol agent good to farm? In what situation will it affect the crop production?
+2. What does Pepino mosaic virus does to crop?
+
+Factual:
+1. In what situation will Macrolophus pygmaeus affect the crop production, in Moerkens 2016 paper? will prey presence affect the damage?
+3. what insect were studies in Moerkens 2021 paper?
+4. What are the main factors affecting the interaction between predatory mites and spider mites in Chan's spider mite paper?
+
+Cross document:
+7. What is the ultimate aim for Chan biocontrol papers?
+8. What does supplementary food does to Macrolophus? what factors should be consider when supplementing Macrolophus and what not?
+
+
+Inference:
+10. What is lacking among these forecasting model to bring real impact to biocontrol decision support?
+

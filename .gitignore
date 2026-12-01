@@ -1,0 +1,18 @@
+# Secrets
+.env
+
+# Environment
+.llm_venv/
+__pycache__/
+
+# Source documents (copyrighted / not for publication)
+data/
+
+# Vector index: contains full-text chunks of the documents above
+storage/
+
+# Raw RAGAS outputs include retrieved document text; stripped copies live in eval/results/
+eval/*.csv
+
+# Personal notes
+setting.md.txt
